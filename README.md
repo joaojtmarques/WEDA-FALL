@@ -126,7 +126,9 @@ It is also provided the begin and end of actual falls, that is, the second where
 Every filename in the dataset follows the following format: **_<user_id>_R<trial_counter>_<sensor_type>.csv_**, and is stored in a directory that identifies the movement, whose name is the code of each movement (see Table 1 and 2). The **_<user_id>_** distinguishes each volunteer, even though it does not identify them, since it is an abstract integer. The **_<trial counter>_** is the identifier of the trial of the movement since each movement was usually repeated more than once. For instance, the file **_dataset/50Hz/F07/U02_R03_accel.csv_** identifies the accelerometer readings with 50Hz for the third trial of fall number 7 (code F07) of the user with **_<user_id>_** = 2.
 
 
+## Acknowledgements
 
+This work was supported by the project IntelligentCare – Intelligent Multimorbidity Management System (Reference LISBOA-01-0247-FEDER-045948) is co-financed by the ERDF – European Regional Development Fund through the Lisbon Portugal Regional Operational Program – LISBOA 2020 and by the Portuguese Foundation for Science and Technology – FCT under CMU Portuga
 
 
 
