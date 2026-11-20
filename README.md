@@ -131,4 +131,32 @@ Every filename in the dataset follows the following format: **_<user_id>_R<trial
 This work was supported by the project IntelligentCare – Intelligent Multimorbidity Management System (Reference LISBOA-01-0247-FEDER-045948) is co-financed by the ERDF – European Regional Development Fund through the Lisbon Portugal Regional Operational Program – LISBOA 2020 and by the Portuguese Foundation for Science and Technology – FCT under CMU Portugal
 
 
+## Citation
 
+If you use this dataset or code in your research, please cite the following [paper](https://www.mdpi.com/1424-8220/23/3/1146):
+
+> J. Marques and P. Moreno, "Online fall detection using wrist devices," *Sensors*, vol. 23, no. 3, p. 1146, 2023.
+
+```bibtex
+@article{marques2023online,
+  title={Online fall detection using wrist devices},
+  author={Marques, Jo{\~a}o and Moreno, Plinio},
+  journal={Sensors},
+  volume={23},
+  number={3},
+  pages={1146},
+  year={2023},
+  publisher={MDPI}
+}
+```
+
+
+## License
+
+[![License: ODC-By](https://img.shields.io/badge/License-ODC--By%201.0-brightgreen.svg)](https://opendatacommons.org/licenses/by/1-0/)
+
+The data in this project is licensed under the
+[Open Data Commons Attribution License (ODC-By) v1.0](https://opendatacommons.org/licenses/by/1-0/).
+
+You are free to share, modify, and use the data, including for commercial purposes,
+provided you give appropriate attribution by citing the paper above.
